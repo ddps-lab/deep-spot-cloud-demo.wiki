@@ -18,7 +18,7 @@
 
 | key | type | description |
 | :-: | :--: | ----------- |
-| timestamp | number | UNIX Epoch Timestamp |
+| timestamp | number (partition) | UNIX Epoch Timestamp |
 | price | number | Current Instance Price |
 | run_count | number | Total log count |
 | total_price | number | Total Price sum |
