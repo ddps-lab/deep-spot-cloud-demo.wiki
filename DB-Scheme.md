@@ -1,6 +1,7 @@
 ### Spot Instance Price Table
 
 `__db__ = "dynamoDB"`
+
 `__tablename__ = "SpotPrice"`
 
 | key | type | description |
@@ -12,6 +13,7 @@
 ### Current Instance Price Table
 
 `__db__ = "dynamoDB"`
+
 `__tablename__ = "CurrentPrice"`
 
 | key | type | description |
