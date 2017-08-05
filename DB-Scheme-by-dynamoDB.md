@@ -1,3 +1,8 @@
+### Scheme 1
+ 이 DB 설계는 모든 DB를 DynamoDB로 사용한다는 전제를 가정하여 설계했습니다.
+ 모든 table의 key를 timestamp로 두어 시간 기준 data visualize를 용이하게 설계하였습니다.
+
+
 ### Spot Instance Price Table
 
 `__db__ = "dynamoDB"`
